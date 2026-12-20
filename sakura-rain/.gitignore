@@ -1,0 +1,5 @@
+node_modules
+dist/*
+!dist/sakura-rain.global.js
+*.tgz
+.DS_Store

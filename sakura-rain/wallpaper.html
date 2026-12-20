@@ -1,0 +1,25 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>Sakura Wallpaper</title>
+  <style>html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000000; }</style>
+</head>
+<body>
+  <script src="./dist/sakura-rain.global.js"></script>
+  <script>
+    const SakuraClass = typeof SakuraRain === "function" ? SakuraRain : (window.SakuraRain && window.SakuraRain.SakuraRain);
+    if (SakuraClass) {
+      new SakuraClass({
+        colors: new Array("#ff4d94", "#ff99cc", "#c084fc", "#ffffff"),
+        count: 280,
+        speed: 0.9,
+        wind: 0.4,
+        size: new Array(10, 32),
+        opacity: new Array(0.65, 1.0),
+        respectReducedMotion: false
+      });
+    }
+  </script>
+</body>
+</html>

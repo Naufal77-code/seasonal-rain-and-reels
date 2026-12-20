@@ -1,0 +1,17 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Autumn Leaves Web",
+  "version": "1.0",
+  "description": "Falling autumn maple leaves overlay powered by sakura-rain.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/sakura-rain.global.js", "start-autumn.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}

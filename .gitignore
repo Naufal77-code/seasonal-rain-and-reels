@@ -1,0 +1,19 @@
+# Excluded project
+shasha-office-3d/
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.tgz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, env & backups
+*.log
+*.tmp
+.env
+.env.*
+*-backup.*

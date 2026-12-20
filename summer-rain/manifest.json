@@ -1,0 +1,17 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Summer Fireflies Web",
+  "version": "1.0",
+  "description": "Glowing summer fireflies and drifting dandelions overlay powered by sakura-rain.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/sakura-rain.global.js", "start-summer.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}

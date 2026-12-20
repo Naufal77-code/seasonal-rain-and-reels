@@ -1,0 +1,17 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Sakura Rain Web",
+  "version": "1.0",
+  "description": "Cherry blossom petals overlay powered by sakura-rain.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/sakura-rain.global.js", "start-sakura.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}

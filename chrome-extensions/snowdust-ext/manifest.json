@@ -1,0 +1,13 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Snowdust Rain Overlay MV3",
+  "version": "1.0.0",
+  "description": "Efek partikel musiman interaktif berbasis HTML5 canvas 2D dengan 3 tingkat depth-of-field.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["./start-snowdust.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
