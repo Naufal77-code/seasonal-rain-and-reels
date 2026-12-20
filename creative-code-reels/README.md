@@ -51,5 +51,5 @@ Based on [Argupta99/creative-code-reels](https://github.com/Argupta99/creative-c
 
 Local customizations in `code-sakura/`:
 - Fixed UTF-8 encoding (removed BOM and mojibake characters) in `code-sakura/code-sakura.html`.
-- Added a custom reverse-loop playback script and integrated `sakura-rain.global.js` + `start-sakura.js` into `code-sakura/code-sakura.html`.
+- Added a native WebGL ping-pong loop (`Skeleton → Wood → Blossoms → Petals → Skeleton`) and integrated `sakura-rain.global.js` + `start-sakura.js` into `code-sakura/code-sakura.html`.
 - Removed the leftover backup file `code-sakura-backup.html`.
